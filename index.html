@@ -625,7 +625,7 @@ kbd{font:700 11.5px var(--body);color:var(--ink);background:var(--seg);border:1p
   <section id="start" class="screen">
    <div class="start-in">
     <h1 class="logo" aria-label="PharmCrush: Top 300 Medications Quiz Game"><em>Pharm</em>Crush</h1>
-    <p class="tagline">Top 400 medications · study for the NAPLEX®</p>
+    <p class="tagline">Top 300 medications · study for the NAPLEX®</p>
     <div class="streak" id="streakLine"></div>
     <div class="modes" id="modes" role="radiogroup" aria-label="Game mode"></div>
     <div class="modeopts" id="modeOpts"></div>
@@ -651,7 +651,8 @@ kbd{font:700 11.5px var(--body);color:var(--ink);background:var(--seg);border:1p
     <section class="about-pc" aria-label="About PharmCrush">
       <h2>A top 300 medications quiz game</h2>
       <p>PharmCrush is a free quiz game that helps pharmacy students, pharmacy technicians and NAPLEX candidates learn the most commonly prescribed drugs. Each drug comes with up to ten question types, from brand and generic names and drug class to indications, contraindications, black box warnings, side effects and antidotes.</p>
-      <p>Play Classic, Daily Challenge, Topic or Time Attack mode, build combos, use power-ups, and review every drug you missed after each game. The first 30 drugs are free to play; a Semester or Lifetime pass unlocks all 400.</p>
+      <p>Play Classic, Daily Challenge, Topic or Time Attack mode, build combos, use power-ups, and review every drug you missed after each game. The first 30 drugs are free to play; a Semester or Lifetime pass unlocks all 300.</p>
+      <p><b>Bonus:</b> beyond the top 300 medications, a pass also includes 100 additional medications.</p>
       <p><a href="/how-to-play/">How to play PharmCrush</a> · <a href="/top-300-drugs/">Browse the top 300 drugs list</a></p>
     </section>
    </div>
@@ -3104,9 +3105,9 @@ const Access = (() => {
     const a = document.getElementById('acctBtn'), f = document.getElementById('freeLine');
     if(a) a.lastChild.textContent = user ? 'Account' : 'Sign in';
     if(!f) return;
-    if(premium()) f.innerHTML = `<span class="pro">${svg('trophy')}${ent.plan==='lifetime' ? 'Lifetime Pass' : ent.plan==='beta' ? `Beta access · ${plural(daysLeft(),'day')} left` : `Semester Pass · ${plural(daysLeft(),'day')} left`}</span> · all ${DRUGS.length} drugs`;
+    if(premium()) f.innerHTML = `<span class="pro">${svg('trophy')}${ent.plan==='lifetime' ? 'Lifetime Pass' : ent.plan==='beta' ? `Beta access · ${plural(daysLeft(),'day')} left` : `Semester Pass · ${plural(daysLeft(),'day')} left`}</span> · all 300 drugs`;
     else if(expired()) f.innerHTML = `${ent.plan==='beta' ? 'Beta access ended' : 'Semester Pass ended'} · <button class="linkbtn" type="button" data-pc-plans>Renew</button>`;
-    else f.innerHTML = `Free play · <b>${left()} of ${ND}</b> drugs left · <button class="linkbtn" type="button" data-pc-plans>Unlock all ${DRUGS.length} drugs</button>`;
+    else f.innerHTML = `Free play · <b>${left()} of ${ND}</b> drugs left · <button class="linkbtn" type="button" data-pc-plans>Unlock all 300 drugs</button>`;
     f.classList.toggle('out', !premium() && left()===0);
   }
   function afterChange(){
