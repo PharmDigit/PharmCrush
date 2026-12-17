@@ -37,7 +37,7 @@
 <meta name="twitter:description" content="A fun top 300 drugs quiz and medication memorization game for pharmacy students and NAPLEX prep.">
 <meta name="twitter:image" content="https://www.top300medications.com/og-image.png">
 <meta name="twitter:image:alt" content="PharmCrush top 300 medications quiz game with colorful answer tiles">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "PharmCrush · Top 300 Medications", "url": "https://www.top300medications.com/", "publisher": {"@type": "Organization", "name": "PharmDigit", "url": "https://www.pharmdigit.com/"}}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "PharmCrush", "url": "https://www.top300medications.com/", "description": "Top 300 medications quiz game for pharmacy students and NAPLEX prep. Quiz brand names, indications, contraindications, black box warnings and side effects.", "applicationCategory": "EducationalApplication", "genre": "Educational quiz game", "operatingSystem": "Any (web browser)", "inLanguage": "en", "image": "https://www.top300medications.com/og-image.png", "audience": {"@type": "EducationalAudience", "educationalRole": "student", "audienceType": "Pharmacy students, PharmD students and NAPLEX candidates"}, "author": {"@type": "Organization", "name": "PharmDigit", "url": "https://www.pharmdigit.com/"}, "offers": [{"@type": "Offer", "name": "Free play (30 drugs)", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Semester Pass (6 months)", "price": "4.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Lifetime Pass", "price": "9.99", "priceCurrency": "USD"}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "PharmCrush · Top 300 Medications", "url": "https://www.top300medications.com/", "publisher": {"@type": "Organization", "name": "PharmDigit", "url": "https://www.pharmdigit.com/"}}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "PharmCrush", "url": "https://www.top300medications.com/", "description": "Top 300 medications quiz game for pharmacy students and NAPLEX prep. Quiz brand names, indications, contraindications, black box warnings and side effects.", "applicationCategory": "EducationalApplication", "genre": "Educational quiz game", "operatingSystem": "Any (web browser)", "inLanguage": "en", "image": "https://www.top300medications.com/og-image.png", "audience": {"@type": "EducationalAudience", "educationalRole": "student", "audienceType": "Pharmacy students, PharmD students and NAPLEX candidates"}, "author": {"@type": "Organization", "name": "PharmDigit", "url": "https://www.pharmdigit.com/"}, "offers": [{"@type": "Offer", "name": "Free play (30 drugs)", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Semester Pass (6 months)", "price": "9.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Annual Pass (12 months)", "price": "17.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Lifetime Pass", "price": "29.99", "priceCurrency": "USD"}]}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -415,14 +415,14 @@ kbd{font:700 11.5px var(--body);color:var(--ink);background:var(--seg);border:1p
 .freeline.out b{color:var(--bad)}
 
 /* pass plans inside the shared PharmDigit dialog */
-.pc-plans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pc-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .pc-plan{border:1px solid var(--pdx-line);border-radius:12px;padding:14px;display:grid;gap:6px;align-content:start;background:var(--pdx-surface)}
 .pc-plan.pick{border:2px solid var(--pdx-accent)}
 .pc-plan-h{display:flex;justify-content:space-between;align-items:center;gap:6px}
 .pc-price{font:700 1.7rem/1.1 var(--pdx-display);color:var(--pdx-fg)}
 .pc-badge{font:800 .68rem/1 var(--pdx-font);letter-spacing:.06em;text-transform:uppercase;background:var(--pdx-accent);color:var(--pdx-accent-ink);padding:5px 7px;border-radius:999px}
 .pc-plan .pdx-btn{margin-top:6px;width:100%}
-@media (max-width:420px){.pc-plans{grid-template-columns:1fr}}
+@media (max-width:640px){.pc-plans{grid-template-columns:1fr}}
 /* user manual page */
 #manual{overflow-y:auto;padding-bottom:10px}
 .man-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -651,7 +651,7 @@ kbd{font:700 11.5px var(--body);color:var(--ink);background:var(--seg);border:1p
     <section class="about-pc" aria-label="About PharmCrush">
       <h2>A top 300 medications quiz game</h2>
       <p>PharmCrush is a free quiz game that helps pharmacy students, pharmacy technicians and NAPLEX candidates learn the most commonly prescribed drugs. Each drug comes with up to ten question types, from brand and generic names and drug class to indications, contraindications, black box warnings, side effects and antidotes.</p>
-      <p>Play Classic, Daily Challenge, Topic or Time Attack mode, build combos, use power-ups, and review every drug you missed after each game. The first 30 drugs are free to play; a Semester or Lifetime pass unlocks all 300.</p>
+      <p>Play Classic, Daily Challenge, Topic or Time Attack mode, build combos, use power-ups, and review every drug you missed after each game. The first 30 drugs are free to play; a Semester, Annual or Lifetime pass unlocks all 300.</p>
       <p><b>Bonus:</b> beyond the top 300 medications, a pass also includes 100 additional medications.</p>
       <p><a href="/how-to-play/">How to play PharmCrush</a> · <a href="/top-300-drugs/">Browse the top 300 drugs list</a></p>
     </section>
@@ -2242,8 +2242,9 @@ const TERMS = `
       <li>Provided “as is,” without warranties of any kind.</li></ul>
   <h3>Free play and passes</h3>
   <ul><li>Without a pass, you can play up to 30 different drugs on each device. Drugs you have already played stay playable.</li>
-      <li><b>Semester Pass (${'$'}4.99)</b>: one-time payment, all drugs in every mode for 6 months from the purchase date. Buying another before it ends adds 6 months to your end date.</li>
-      <li><b>Lifetime Pass (${'$'}9.99)</b>: one-time payment, no expiration.</li>
+      <li><b>Semester Pass (${'$'}9.99)</b>: one-time payment, all drugs in every mode for 6 months from the purchase date. Buying another before it ends adds 6 months to your end date.</li>
+      <li><b>Annual Pass (${'$'}17.99)</b>: one-time payment, all drugs in every mode for 12 months from the purchase date. Buying it while another pass is active adds 12 months to your end date.</li>
+      <li><b>Lifetime Pass (${'$'}29.99)</b>: one-time payment, no expiration.</li>
       <li>Nothing renews automatically. A pass is tied to your PharmCrush account, works on any device where you sign in, and does not unlock other PharmDigit apps.</li></ul>
   <h3>Your privacy</h3>
   <p>An account is optional and is needed only to buy or use a pass. If you create one, PharmDigit stores your email address, an account ID and your PharmCrush pass record using Google Firebase. Payments are processed by Stripe; PharmDigit never sees your card number. Your scores, day streak, settings, missed drugs and free-play count stay in this browser’s local storage on this device. Spoken words use your device’s built-in voice.</p>
@@ -2322,6 +2323,7 @@ function buildManual(){
       <p>When a new drug comes up after that, the game pauses and offers a pass:</p>
       <ul class="mlist">
         <li><span class="mi">${svg('calendar')}</span><b>${PC_PLANS.semester.name} — ${PC_PLANS.semester.price}</b>, one-time: all ${DRUGS.length} drugs for 6 months from purchase</li>
+        <li><span class="mi">${svg('calendar')}</span><b>${PC_PLANS.annual.name} — ${PC_PLANS.annual.price}</b>, one-time: all ${DRUGS.length} drugs for 12 months from purchase</li>
         <li><span class="mi">${svg('trophy')}</span><b>${PC_PLANS.lifetime.name} — ${PC_PLANS.lifetime.price}</b>, one-time: all ${DRUGS.length} drugs, no expiration</li></ul>
       <h3>How to buy</h3>
       <ol class="steps"><li>Choose a pass, then create a free account or sign in (an account from another PharmDigit app works too).</li>
@@ -2412,9 +2414,9 @@ function home(){
 /* ====================================================================
    ACCESS · ACCOUNTS · PAYMENTS  (same flow as PharmRx and the other PharmDigit apps)
    Free play: the first 30 different drugs played on this device. Drugs already played
-   stay playable. A PharmCrush Semester or Lifetime Pass unlocks all of them.
+   stay playable. A PharmCrush Semester, Annual or Lifetime Pass unlocks all of them.
    Passes are granted ONLY by the shared Stripe webhook, which writes
-   pharmcrush_entitlements/{uid} = { planType:'semester'|'lifetime', expiresAt, purchasedAt };
+   pharmcrush_entitlements/{uid} = { planType:'semester'|'annual'|'lifetime', expiresAt, purchasedAt };
    this page just listens to that document.
    PharmCrush uses its own Firebase sign-in session (named app 'pharmcrush'),
    so signing in or out here does not affect the other PharmDigit apps.
@@ -2431,7 +2433,7 @@ const PC_CONFIG = {
   },
   // Shared PharmDigit checkout function (same one PharmRx and PharmPK use). Its price list decides which app a purchase unlocks.
   checkoutEndpoint:'https://createcheckoutsession-py7rz4z5bq-uc.a.run.app',
-  prices:{semester:'price_1UUvQGRpvhB9DoxSYlaYrZs9', lifetime:'price_1UUvQqRpvhB9DoxSxuBaTJmO'},
+  prices:{semester:'price_1UngGfRpvhB9DoxStoSbZW4a', annual:'price_1UngHPRpvhB9DoxSqi3VhD64', lifetime:'price_1UngJARpvhB9DoxSwu3AfCvj'},
   app:'pharmcrush',
   entitlementCollection:'pharmcrush_entitlements',
   freeDrugs:30,
@@ -2439,8 +2441,9 @@ const PC_CONFIG = {
   sdkVersion:'10.12.2'
 };
 const PC_PLANS = {
-  semester:{name:'Semester Pass', price:'$4.99', term:'6 months from purchase'},
-  lifetime:{name:'Lifetime Pass', price:'$9.99', term:'no expiration'}
+  semester:{name:'Semester Pass', price:'$9.99', term:'6 months from purchase'},
+  annual:{name:'Annual Pass', price:'$17.99', term:'12 months from purchase'},
+  lifetime:{name:'Lifetime Pass', price:'$29.99', term:'no expiration'}
 };
 const SUPPORT_EMAIL = 'support@pharmdigit.com';
 
@@ -2844,7 +2847,7 @@ window.PDX = window.PDX || (function () {
   /* Standard account dialog. o: { app, email, status, plan, state, onPlans, onBeta, onSignOut, onRefresh, note, extraHtml, onMount } */
   function account(o) {
     var acts = [];
-    var paid = o.state === 'active' && (o.plan === 'semester' || o.plan === 'lifetime');
+    var paid = o.state === 'active' && (o.plan === 'semester' || o.plan === 'annual' || o.plan === 'lifetime');
     if (!(o.state === 'active' && o.plan === 'lifetime') && o.onPlans) acts.push({ label: o.state === 'active' ? (o.plan === 'beta' ? 'View plans' : 'Extend or upgrade') : (o.state === 'expired' && o.plan !== 'beta') ? 'Renew a pass' : 'View plans', primary: true, onClick: function () { close(); o.onPlans(); } });
     if (!paid && o.state !== 'active' && o.onBeta) acts.push({ label: 'Redeem a beta code', onClick: function () { close(); o.onBeta(); } });
     if (o.onRefresh && (o.state === 'error' || o.state === 'checking')) acts.push({ label: 'Check my pass again', ghost: true, onClick: function () { o.onRefresh(); } });
@@ -2880,8 +2883,10 @@ const Access = (() => {
   const cacheGet = uid => { try{ const c = JSON.parse(localStorage.getItem(CACHE) || 'null'); return c && (uid==null || c.uid===uid) ? c.ent : null; }catch(e){ return null; } };
   const cacheSet = (uid, e) => { try{ e && uid ? localStorage.setItem(CACHE, JSON.stringify({uid, ent:e})) : localStorage.removeItem(CACHE); }catch(x){} };
   ent = cacheGet(null);   // trust the last known pass until sign-in loads, so paid players never see a lock flash
-  const premium = () => !!ent && ent.status==='active' && (ent.plan==='lifetime' || ((ent.plan==='semester'||ent.plan==='beta') && typeof ent.expiresAt==='number' && ent.expiresAt > Date.now()));
-  const expired = () => !!ent && ent.status==='active' && (ent.plan==='semester'||ent.plan==='beta') && !premium();
+  const TIMED = ['semester','annual','beta'];   // passes with an end date
+  const passName = () => ent && PC_PLANS[ent.plan] ? PC_PLANS[ent.plan].name : 'Semester Pass';
+  const premium = () => !!ent && ent.status==='active' && (ent.plan==='lifetime' || (TIMED.includes(ent.plan) && typeof ent.expiresAt==='number' && ent.expiresAt > Date.now()));
+  const expired = () => !!ent && ent.status==='active' && TIMED.includes(ent.plan) && !premium();
   const daysLeft = () => ent && ent.expiresAt ? Math.max(0, Math.ceil((ent.expiresAt - Date.now()) / 864e5)) : null;
   const entKey = () => JSON.stringify([ent&&ent.status, ent&&ent.plan, ent&&ent.expiresAt]);
 
@@ -2919,7 +2924,7 @@ const Access = (() => {
       return this.db.doc(`${PC_CONFIG.entitlementCollection}/${uid}`).onSnapshot(d => {
         if(!d.exists) return cb({status:'none', plan:null, expiresAt:null, purchasedAt:null});
         const x = d.data(), ms = t => t && t.toMillis ? t.toMillis() : (typeof t==='number' ? t : null);
-        const plan = x.planType==='lifetime' || x.planType==='semester' || x.planType==='beta' ? x.planType : null;
+        const plan = x.planType==='lifetime' || TIMED.includes(x.planType) ? x.planType : null;
         cb({status:plan?'active':'none', plan, expiresAt:plan && plan!=='lifetime' ? ms(x.expiresAt) : null, purchasedAt:ms(x.purchasedAt)});
       }, err => { console.warn('PharmCrush pass lookup failed', err); cb(null, err); });
     },
@@ -2968,22 +2973,23 @@ const Access = (() => {
 
   /* ---------- plans (the pop-up after the free drugs) ---------- */
   function openPlans(){
-    const life = premium() && ent.plan==='lifetime', sem = premium() && ent.plan==='semester', inGame = !!waiter;
-    const title = expired() ? (ent.plan==='beta' ? 'Your beta access has ended' : 'Your Semester Pass has ended')
+    const life = premium() && ent.plan==='lifetime', timed = premium() && (ent.plan==='semester' || ent.plan==='annual'), inGame = !!waiter;
+    const title = expired() ? (ent.plan==='beta' ? 'Your beta access has ended' : `Your ${passName()} has ended`)
                 : premium() ? 'Your PharmCrush pass' : left()===0 ? `You’ve played your ${ND} free drugs` : `Unlock all ${DRUGS.length} drugs`;
     const intro = expired() ? `It ended on ${fmtDate(ent.expiresAt)}. Choose a pass to keep playing all ${DRUGS.length} drugs.`
                 : life ? 'You have a Lifetime Pass: every drug in every mode, with no expiration.'
-                : sem ? `Semester Pass active until <b>${fmtDate(ent.expiresAt)}</b> (${plural(daysLeft(),'day')} left). Extending adds 6 months to your end date; upgrading to Lifetime removes the expiration.`
+                : timed ? `${passName()} active until <b>${fmtDate(ent.expiresAt)}</b> (${plural(daysLeft(),'day')} left). A Semester Pass adds 6 months to your end date and an Annual Pass adds 12; upgrading to Lifetime removes the expiration.`
                 : `Sign in and choose a one-time pass to play all ${DRUGS.length} top drugs in every mode: Classic, Daily Challenge, Topic and Time Attack.`;
     const card = k => { const p = PC_PLANS[k];
-      const lbl = life ? 'Included in your Lifetime Pass' : k==='semester' ? (sem ? 'Extend 6 months' : expired() ? 'Renew Semester Pass' : 'Choose Semester Pass') : (sem ? 'Upgrade to Lifetime' : 'Choose Lifetime Pass');
+      const lbl = life ? 'Included in your Lifetime Pass' : k==='semester' ? (timed ? 'Add 6 months' : expired() && ent.plan==='semester' ? 'Renew Semester Pass' : 'Choose Semester Pass')
+        : k==='annual' ? (timed ? 'Add 12 months' : expired() && ent.plan==='annual' ? 'Renew Annual Pass' : 'Choose Annual Pass') : (timed ? 'Upgrade to Lifetime' : 'Choose Lifetime Pass');
       return `<div class="pc-plan${k==='lifetime' ? ' pick' : ''}">
         <div class="pc-plan-h"><b>${p.name}</b>${k==='lifetime' ? '<span class="pc-badge">Best value</span>' : ''}</div>
         <div class="pc-price">${p.price}</div><div class="pdx-small pdx-muted">One-time payment · ${p.term}</div>
         <button class="pdx-btn${k==='lifetime' ? ' primary' : ''}" type="button" data-buy="${k}" ${life ? 'disabled' : ''}>${lbl}</button></div>`; };
     PDX.modal('plans',
       `<h2 id="pdx-title">${title}</h2><p class="pdx-small">${intro}</p>
-       <div class="pc-plans">${card('semester')}${card('lifetime')}</div>
+       <div class="pc-plans">${card('semester')}${card('annual')}${card('lifetime')}</div>
        <p class="pdx-small pdx-muted">${user ? `Signed in as <b>${PDX.esc(user.email || 'your account')}</b>.` : 'Next you will create a free account or sign in, then go straight to secure checkout.'} Payments are processed by Stripe; PharmDigit never sees your card number. Nothing renews automatically. A PharmCrush pass does not unlock other PharmDigit apps.</p>
        ${inGame ? `<div class="pdx-row"><button class="pdx-btn ghost" type="button" data-pc="free">${used.size ? `Keep playing my ${used.size} free drug${used.size===1?'':'s'}` : 'Not now'}</button><button class="pdx-btn ghost" type="button" data-pc="quit">End game</button></div>` : ''}`,
       b => {
@@ -3071,7 +3077,7 @@ const Access = (() => {
     if(!user) return openGetStarted();
     const st = premium() ? 'active' : expired() ? 'expired' : 'free';
     PDX.account({email:user.email || 'your account', state:st, plan:ent && ent.plan,
-      status:PDX.passStatus({state:st, plan:ent && ent.plan, expiresAt:ent && ent.expiresAt, purchasedAt:ent && ent.purchasedAt, semName:'Semester Pass', lifeName:'Lifetime Pass', termDays:183, freeText:freeText()}),
+      status:PDX.passStatus({state:st, plan:ent && ent.plan, expiresAt:ent && ent.expiresAt, purchasedAt:ent && ent.purchasedAt, semName:passName(), lifeName:'Lifetime Pass', termDays:ent && ent.plan==='annual' ? 366 : 183, freeText:freeText()}),
       note:'Your pass is saved to your account and works on any device where you sign in. Each PharmDigit app is purchased separately.',
       extraHtml: user.verified === false ? '<div class="pdx-fb" style="background:var(--pdx-warn-soft);border-radius:10px;padding:10px 12px"><span class="ttl">Email not verified</span><span class="pdx-small">Verify your email before buying a pass. <button class="pdx-link" type="button" data-pc-verify>Verify now</button></span></div>' : '',
       onMount: b => { const v = b.querySelector('[data-pc-verify]'); if(v) v.onclick = () => { fb.sendVerify().catch(() => {}); verifyDialog(null); }; },
@@ -3095,7 +3101,7 @@ const Access = (() => {
     const done = () => premium() && entKey() !== before;
     for(let i=0; i<25 && !done(); i++) await sleep(i ? 1000 : 300);   // the webhook usually lands within a few seconds
     if(done()){ const life = ent.plan==='lifetime';
-      info('Payment successful', `<div class="pdx-fb ok"><span class="ttl">${life ? 'Lifetime Pass active' : `Semester Pass active until ${fmtDate(ent.expiresAt)}`}</span><span>All ${DRUGS.length} drugs are unlocked in every mode. Stripe has emailed your receipt.</span></div><div class="pdx-row"><button class="pdx-btn primary" type="button" data-pc-ok>Play</button></div>`);
+      info('Payment successful', `<div class="pdx-fb ok"><span class="ttl">${life ? 'Lifetime Pass active' : `${passName()} active until ${fmtDate(ent.expiresAt)}`}</span><span>All ${DRUGS.length} drugs are unlocked in every mode. Stripe has emailed your receipt.</span></div><div class="pdx-row"><button class="pdx-btn primary" type="button" data-pc-ok>Play</button></div>`);
       if(typeof FX !== 'undefined') try{ FX.confetti(120); }catch(e){}
     } else info('Activating your pass', `<p class="pdx-small">We have not been able to confirm the payment yet. If you completed checkout, your pass will appear automatically within a few minutes; reload the page if needed.</p><p class="pdx-small pdx-muted">Still locked after 10 minutes? Email ${SUPPORT_EMAIL} with your Stripe receipt.</p><div class="pdx-row"><button class="pdx-btn primary" type="button" data-pc-ok>OK</button></div>`);
   }
@@ -3105,8 +3111,8 @@ const Access = (() => {
     const a = document.getElementById('acctBtn'), f = document.getElementById('freeLine');
     if(a) a.lastChild.textContent = user ? 'Account' : 'Sign in';
     if(!f) return;
-    if(premium()) f.innerHTML = `<span class="pro">${svg('trophy')}${ent.plan==='lifetime' ? 'Lifetime Pass' : ent.plan==='beta' ? `Beta access · ${plural(daysLeft(),'day')} left` : `Semester Pass · ${plural(daysLeft(),'day')} left`}</span> · all 300 drugs`;
-    else if(expired()) f.innerHTML = `${ent.plan==='beta' ? 'Beta access ended' : 'Semester Pass ended'} · <button class="linkbtn" type="button" data-pc-plans>Renew</button>`;
+    if(premium()) f.innerHTML = `<span class="pro">${svg('trophy')}${ent.plan==='lifetime' ? 'Lifetime Pass' : ent.plan==='beta' ? `Beta access · ${plural(daysLeft(),'day')} left` : `${passName()} · ${plural(daysLeft(),'day')} left`}</span> · all 300 drugs`;
+    else if(expired()) f.innerHTML = `${ent.plan==='beta' ? 'Beta access ended' : `${passName()} ended`} · <button class="linkbtn" type="button" data-pc-plans>Renew</button>`;
     else f.innerHTML = `Free play · <b>${left()} of ${ND}</b> drugs left · <button class="linkbtn" type="button" data-pc-plans>Unlock all 300 drugs</button>`;
     f.classList.toggle('out', !premium() && left()===0);
   }
